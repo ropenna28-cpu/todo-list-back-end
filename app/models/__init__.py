@@ -12,6 +12,7 @@ construção destes 14 dias fez o caminho oposto: `normalizar_email`,
 
 # As duas tabelas do banco: tarefas e usuários.
 from app.models.tarefa import Tarefa
+from app.models.token_redefinicao import TokenRedefinicao
 from app.models.usuario import Usuario
 
-__all__ = ["Tarefa", "Usuario"]
+__all__ = ["Tarefa", "TokenRedefinicao", "Usuario"]
