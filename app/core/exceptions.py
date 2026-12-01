@@ -67,3 +67,14 @@ class CredenciaisInvalidas(NaoAutenticado):
 class TokenInvalido(NaoAutenticado):
     """Token inválido ou expirado."""
     mensagem = "Sessão inválida. Entre novamente."
+
+
+# ---- Recuperação de senha e serviços externos ----
+class TokenDeRedefinicaoInvalido(RegraDeNegocioViolada):
+    """Link de redefinição inexistente, vencido ou já usado (422)."""
+    mensagem = "Link inválido ou expirado. Peça um novo e-mail de redefinição."
+
+
+class FalhaNoEnvioDeEmail(ErroDeDominio):
+    """O serviço de e-mail recusou o envio ou não respondeu (503)."""
+    mensagem = "Não foi possível enviar o e-mail agora. Tente novamente em alguns minutos."
